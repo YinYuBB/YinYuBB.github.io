@@ -168,28 +168,50 @@
 }
 
 /* ==========================================
-   Recent News list (home page) — numbered feed
+   Home page: dated lists (news, education, work)
    ========================================== */
-ol.news-list {
-  list-style: decimal outside;
-  padding-left: 1.8em;       /* room for the auto-numbers */
+.page__content ol.news-list,
+.page__content ul.entry-list {
+  list-style: none;
+  padding-left: 0;
   margin: 0 0 1.2em 0;
-  max-height: 280px;         /* compact; scroll if longer */
+}
+
+.page__content ol.news-list {
+  max-height: 320px;         /* compact; scroll if longer */
   overflow-y: auto;
 }
 
-ol.news-list > li.news-item {
-  padding: 4px 0;
+/* date in a left column, text on the right */
+.news-list > li.news-item,
+.entry-list > li {
+  position: relative;
+  margin: 0;
+  padding: 7px 0 7px 7.5em;
   line-height: 1.55;
-  color: #333;
 }
 
-.news-date {
+.news-date,
+.entry-date {
+  position: absolute;
+  left: 0;
   font-weight: 600;
   color: #1a5490;
   font-variant-numeric: tabular-nums;
-  margin-right: 4px;
+  white-space: nowrap;
 }
 
-.news-list a { color: #0366d6; text-decoration: none; }
-.news-list a:hover { text-decoration: underline; }
+/* one link colour across the page body */
+.page__content a { color: #0366d6; text-decoration: none; }
+.page__content a:hover { text-decoration: underline; }
+
+/* wave next to "About me", home page only (keeps the emoji out of the tab title) */
+.page__inner-wrap:has(.news-list) .page__title::before { content: "\1F44B\00A0"; }
+
+/* phones: date goes above the text */
+@media (max-width: 600px) {
+  .news-list > li.news-item,
+  .entry-list > li { padding-left: 0; }
+  .news-date,
+  .entry-date { position: static; display: block; }
+}
