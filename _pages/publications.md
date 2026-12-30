@@ -22,7 +22,7 @@ author_profile: true
         
         <p class="publication-meta">
           <span class="publication-venue">{{ post.venue }}</span>
-          <span class="publication-year">{{ post.date | date: "%Y" }}</span>
+          <span class="publication-year">{{ post.venue_year | default: post.date | date: "%Y" }}</span>
         </p>
         
         {% if post.tags %}

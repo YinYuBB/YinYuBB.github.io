@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I'm a first-year PhD student at the University of Queensland, working under the guidance of [Prof. Guido Zuccon](https://about.uq.edu.au/experts/22857), [Assoc. Prof. Bevan Koopman](https://bevankoopman.github.io/), and [Dr. Shuai Wang](https://wshuai190.github.io/). My research sits at the intersection of information retrieval, large language models, and biomedical applications.
+I'm a second-year PhD student at the University of Queensland, working under the guidance of [Prof. Guido Zuccon](https://about.uq.edu.au/experts/22857), [Assoc. Prof. Bevan Koopman](https://bevankoopman.github.io/), and [Dr. Shuai Wang](https://wshuai190.github.io/). My research focuses on the safety and robustness of agentic search, exploring how to better adapt traditional information retrieval technologies to current agentic search.
 
 ## **Recent News**
 
@@ -35,4 +35,4 @@ I'm a first-year PhD student at the University of Queensland, working under the 
 
 ## **Research Interests**
 
-My research focuses on information retrieval, multimodal analysis of large language models, and artificial intelligence-assisted biomedical applications.
+My research focuses on the safety and robustness of agentic search. I am also interested in how to better adapt traditional IR technologies to agentic search, and in what agentic search that is both effective and efficient should look like.
