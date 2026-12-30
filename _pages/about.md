@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I'm a second-year PhD student at the University of Queensland, working under the guidance of [Prof. Guido Zuccon](https://about.uq.edu.au/experts/22857), [Assoc. Prof. Bevan Koopman](https://bevankoopman.github.io/), and [Dr. Shuai Wang](https://wshuai190.github.io/). My research focuses on the safety and robustness of agentic search, exploring how to better adapt traditional information retrieval technologies to current agentic search.
+I'm a second-year PhD student at the University of Queensland, working under the guidance of [Prof. Guido Zuccon](https://about.uq.edu.au/experts/22857), [Assoc. Prof. Bevan Koopman](https://bevankoopman.github.io/), and [Dr. Shuai Wang](https://wshuai190.github.io/).
+
+My research focuses on the safety and robustness of agentic search. I am also interested in how to better adapt traditional IR technologies to agentic search, and in what agentic search that is both effective and efficient should look like.
 
 ## **Recent News**
 
@@ -26,13 +28,10 @@ I'm a second-year PhD student at the University of Queensland, working under the
 - Bachelor's in Computer Science, Xi'an Jiaotong-Liverpool University and University of Liverpool (2019–2023), supervised by [Dr. Meng Fang](https://mengfn.github.io/)
 
 ## **Work Experience**
+- Teaching Assistant, School of Electrical Engineering and Computer Science, The University of Queensland (2026), Course: INFS7410
 - Research Assistant, School of Biomedical Informatics and Data Science, Yale University (2024–2025), supervised by [Dr. Qingyu Chen](https://medicine.yale.edu/profile/qingyu-chen/)
 
 ## **Academic Services**
 - Conference reviewer — ACL
 - Journal reviewer — ACM Trans. on Computing for Healthcare
 - Volunteer, EMNLP 2025, Suzhou
-
-## **Research Interests**
-
-My research focuses on the safety and robustness of agentic search. I am also interested in how to better adapt traditional IR technologies to agentic search, and in what agentic search that is both effective and efficient should look like.
